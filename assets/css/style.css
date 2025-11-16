@@ -1223,3 +1223,36 @@ form .button-area {
   top: calc(100% - 12rem);
 }
 /* scroll top ends */
+
+#education {
+    padding-bottom: 0 !important;
+    margin-bottom: 0 !important;
+}
+
+#education .box-container {
+    margin-bottom: 0 !important;
+}
+
+#education .box:last-child {
+    margin-bottom: 0 !important;
+}
+#education {
+    padding: 2rem 9% 0 9%; /* chỉ giữ padding top & 2 bên, bỏ padding-bottom */
+    margin-bottom: 0;
+}
+#education .box-container {
+    gap: 0; /* nếu đang dùng flex gap */
+    margin-bottom: 0;
+}
+
+#education {
+    min-height: 50vh;      /* bỏ 100vh */
+    padding: 2rem 9% 0 9%; /* giữ padding top & 2 bên, bỏ padding-bottom */
+}
+
+
+
+
+
+
+
